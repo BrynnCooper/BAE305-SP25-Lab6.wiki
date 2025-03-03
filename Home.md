@@ -10,8 +10,11 @@ Elizabeth’s and Brynn's Lab 6 Report
 The goal of this lab is to learn about the ultrasonic sensor and how to control the movement of the robot's wheels. We developed a program for object detection, distance measurement, and to avoid collisions. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+
+* Ultrasonic Sensor
+* 2 Motors
+* Motor Driver
+* RedBoard
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -23,20 +26,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
-
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
-
-
 # Test Equipment
-1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+
+1. Computer running Arduino IDE
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
