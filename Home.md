@@ -404,6 +404,8 @@ void stopMotors() {
 }
 ```
 
+5. after doing some testing, we found that the minimum speed the motors could move forward was 20. 
+
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
