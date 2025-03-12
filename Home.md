@@ -278,7 +278,7 @@ void loop() {
 
 **Part 2 - Move it**
 
-4. For this part of the lab, we modified the code from the sparkfun site so we could control the direction and the speed of the two motors. As shown in the code below, we changed the user input to a direction and a value for the speed (slow, medium, or high).
+4. For this part of the lab, we modified the code from the Sparkfun site so we could control the direction and the speed of the two motors. As shown in the code below, we changed the user input to a direction and a value for the speed (slow, medium, or high). We did this by adding an if/then statement that set the motor speed to specific values when the user entered the speed they wanted. We kept the direction section of the code so the motors were still able to go forward, backward, left, and right. 
 
 ```c++
 / Motor A (Right Motor) Pins
