@@ -27,6 +27,7 @@ The goal of this lab is to learn about the ultrasonic sensor and how to control 
 
 Figure 1: Image of connection of the ultrasonic sensor HC-SR04 to the RedBoard from lab instructions
 
+![image](https://github.com/user-attachments/assets/e77c940b-2cf1-4e4c-afd9-ab4ddd83ec8c)
 
 Figure 2: Our circuit connecting the ultrasonic sensor to the redboard. This sensor works by using the time it takes for an ultrasonic pulse that it sends out to hit a barrier and come back. 
 
@@ -79,17 +80,7 @@ Figure 3: Two Motor Connection Circuit from lab instructions.
 
   Control a two wheeled robot by sending direction commands through the serial monitor.
   This sketch was adapted from one of the activities in the SparkFun Guide to Arduino.
-  Check out the rest of the book at
-  https://www.sparkfun.com/products/14326
-
-  This sketch was written by SparkFun Electronics, with lots of help from the Arduino community.
-  This code is completely free for any use.
-
-  View circuit diagram and instructions at: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40
-  Download drawings and code at: https://github.com/sparkfun/SIK-Guide-Code
-*/
-
-
+ 
 //the right motor will be controlled by the motor A pins on the motor driver
 const int AIN1 = 13;           //control pin 1 on the motor driver for the right motor
 const int AIN2 = 12;            //control pin 2 on the motor driver for the right motor
@@ -235,8 +226,6 @@ void leftMotor(int motorSpeed)                        //function for driving the
 }
 ```
 
-
-
 # Results
 
 **Part 1 - Learn to Listen**
@@ -274,7 +263,7 @@ void loop() {
 ```
 2. After changing the code to the pins to match our circuit, we spent a few minutes testing if the sensor was correctly displaying the distance that objects were from it on the serial monitor using a ruler. We tested our hands, a sheet of paper, and our ipads, and the serial monitor correctly sensed the distance of every object. 
 
-3. Next, we used the ruler to find the resolution of the sensing system, which is the minimum value the sensor can sense. We found that the resolution was 1.02 mm. Using the ruler, we determined how qualitatively precise the sensor was by slowly moving Brynn's hand closer and closer to the sensor. The sensor was able to sense every small miniscule change in the distance between her hand and the sensor. However, we found that the sensor could not sense the distance of foam. This is because foam absorbs all of the sound released from the sensor. 
+3. Next, we used the ruler to find the resolution of the sensing system, which is the minimum value the sensor can sense. We found that the resolution was 1.02 mm. Using the ruler, we determined how qualitatively precise the sensor was by slowly moving Brynn's hand closer and closer to the sensor. The sensor could sense every small minuscule change in the distance between her hand and the sensor. However, we found that the sensor could not sense the distance of foam. This is because foam absorbs all of the sound released from the sensor. 
 
 **Part 2 - Move it**
 
@@ -404,12 +393,22 @@ void stopMotors() {
 }
 ```
 
-5. after doing some testing, we found that the minimum speed the motors could move forward was 20. 
+5. After doing some testing, we found that the minimum speed the motors could move forward was 20. 
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+**Part 1- Learn to listen**
+
+**4a. What was the resolution of the sensing system?**
+
+The resolution of the sensing system (the minimum value the sensor can sense) was 1.02mm. This sensor had a limitation on its resolution most likely due to the sensor and the way it processes echoes. Therefore, there is a minimum time requirement for the ultrasonic sensor to emit a sound wave and measure how long the echo returns.
+
+**4b. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.**
+
+
+
+
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
