@@ -417,14 +417,9 @@ Using the ruler provided, we slowly moved Brynn’s hand closer and closer to th
 
 The minimum speed for the motors to move forward is 20. We discussed why there might be a minimum speed requirement for motors to move and we thought maybe its to ensure that the motor is efficiently operating or maybe to prevent overheating. Also, it could be due to design characteristics like a motor being designed to operate within a specific speed range.
 
-One design decision that had an impact on our results was constructing our 'if-else' statement within the Part 2 code of this assignment. We originally were thinking of doing 
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+One design decision that had an impact on our results was constructing our 'if-else' statement within the Part 2 code of this assignment. We originally were thinking of editing the digitalWrite codes within the leftMotor and rightMotor to where fast would be digitalWrite 'high, high'. Furthermore, medium speed would be 'high, slow', and slow speed would be 'slow, slow'. We quickly found out that this was faulty logic because the digitalWrite codes control which was the motor turns. Therefore, we found out the correct way was to establish the Speed level as slow when the motorSpeed was a specific number. Through this decision, we better realized what to do for an if-else statement.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we created two separate circuits with an ultrasonic sensor and used this sensor with applied code to detect objects and measure the distance from the sensor to various objects. We also worked with two motors, editing code to make them move at certain speeds 
