@@ -71,6 +71,10 @@ void loop() {
 
 Figure 3: Two Motor Connection Circuit from lab instructions. 
 
+![image](https://github.com/user-attachments/assets/48412c38-ba92-4a8b-851d-e5473d3e5eff)
+
+Figure 4: Circuit Set Up For Motor/ Ultrasonic Sensor Integration
+
 2. Next, we wrote a program to control the movement of both motors. We modified the code below, which we retrieved from Sparkfun Inventor Kit's website. This code controls the two motors through direction and distance. We changed it to control the motors through direction and speed. These changes are shown in the Results section of this report. 
 
 ```c++
@@ -405,10 +409,15 @@ The resolution of the sensing system (the minimum value the sensor can sense) wa
 
 **4b. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.**
 
+Using the ruler provided, we slowly moved Brynn’s hand closer and closer to the sensor. The sensor was able to sense every minute change in the distance between her hand and the sensor. (Using time it takes for ultrasonic pulse to hit a barrier and come back). We also found out that the sensor can't detect foam (it’s magical and absorbs all of the sound released from the sensor.)
 
+**Part 2- Move It**
 
+**3a. What is the minimum speed number for the motors to move forward?**
 
+The minimum speed for the motors to move forward is 20. We discussed why there might be a minimum speed requirement for motors to move and we thought maybe its to ensure that the motor is efficiently operating or maybe to prevent overheating. Also, it could be due to design characteristics like a motor being designed to operate within a specific speed range.
 
+One design decision that had an impact on our results was constructing our 'if-else' statement within the Part 2 code of this assignment. We originally were thinking of doing 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
